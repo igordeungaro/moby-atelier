@@ -99,3 +99,12 @@ Licensing
 Moby is licensed under the Apache License, Version 2.0. See
 [LICENSE](https://github.com/moby/moby/blob/master/LICENSE) for the full
 license text.
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [moby/moby](https://github.com/moby/moby), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/moby/moby
